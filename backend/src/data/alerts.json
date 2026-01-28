@@ -14,5 +14,13 @@
     "visaType": "Tourist",
     "status": "Active",
     "createdAt": "2026-01-28T05:24:35.425Z"
+  },
+  {
+    "id": "4a339e0a-6f4d-4e1e-acd7-d9b245809ca0",
+    "country": "London",
+    "city": "France",
+    "visaType": "Business",
+    "status": "Active",
+    "createdAt": "2026-01-28T06:30:32.545Z"
   }
 ]

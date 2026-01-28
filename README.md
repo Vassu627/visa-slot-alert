@@ -64,3 +64,17 @@ Used file-based JSON storage instead of a database to keep the tool lightweight 
 Separated routes, controllers, and middleware for clean architecture.
 Implemented centralized error handling for consistent API responses.
 Kept frontend UI minimal to focus on functionality and clarity.
+
+## Bonus Features Implemented
+
+- Pagination support for alert listing
+- Backend input validation using custom middleware
+- Environment variables for configuration
+- Deployment considerations documented
+
+## Deployment Notes
+
+- Backend can be deployed on Render or Railway.
+- Frontend can be deployed on Vercel or Netlify.
+- Environment variables should be configured in the hosting platform.
+- File-based storage should be replaced with a database in production.

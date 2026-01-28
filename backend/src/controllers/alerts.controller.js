@@ -16,7 +16,7 @@ const writeAlerts = (data) => {
 exports.getAlerts = (req, res, next) => {
   try {
     let alerts = readAlerts();
-    const { country, status } = req.query;
+    const { country, status, page = 1, limit = 5 } = req.query;
 
     if (country) {
       alerts = alerts.filter(
@@ -30,7 +30,17 @@ exports.getAlerts = (req, res, next) => {
       );
     }
 
-    res.status(200).json(alerts);
+    const startIndex = (page - 1) * limit;
+    const endIndex = page * limit;
+
+    const paginatedAlerts = alerts.slice(startIndex, endIndex);
+
+    res.status(200).json({
+      total: alerts.length,
+      page: Number(page),
+      limit: Number(limit),
+      data: paginatedAlerts,
+    });
   } catch (err) {
     next(err);
   }

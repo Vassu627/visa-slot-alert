@@ -1,5 +1,6 @@
 const express = require("express");
 const router = express.Router();
+const validateAlert = require("../middleware/validateAlert");
 
 const {
   getAlerts,
@@ -9,7 +10,7 @@ const {
 } = require("../controllers/alerts.controller");
 
 router.get("/", getAlerts);
-router.post("/", createAlert);
+router.post("/", validateAlert, createAlert);
 router.put("/:id", updateAlert);
 router.delete("/:id", deleteAlert);
 
