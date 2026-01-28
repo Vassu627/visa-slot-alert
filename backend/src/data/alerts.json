@@ -1,0 +1,18 @@
+[
+  {
+    "id": "5a663c9b-5202-4a92-b9fc-4992b0746f63",
+    "country": "USA",
+    "city": "New York",
+    "visaType": "H1B",
+    "status": "Active",
+    "createdAt": "2026-01-28T04:10:55.236Z"
+  },
+  {
+    "id": "0f7a2a8a-c496-428e-b7d8-2d82c7fcb020",
+    "country": "Thailand",
+    "city": "Thai",
+    "visaType": "Tourist",
+    "status": "Active",
+    "createdAt": "2026-01-28T05:24:35.425Z"
+  }
+]
